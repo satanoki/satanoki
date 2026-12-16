@@ -1,44 +1,45 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="800" height="24"
-     viewBox="0 0 800 24">
+     width="800" height="30"
+     viewBox="0 0 800 30">
 
   <defs>
     <linearGradient id="pulse">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <path
-    d="M0 12 H365 L375 5 L385 19 L395 12 H800"
+    d="M0 15 H365 L375 7 L385 23 L395 15 H800"
     fill="none"
-    stroke="#444444"
-    stroke-width="1"
-  />
+    stroke="#555555"
+    stroke-width="1"/>
 
-  <rect x="0" y="11" width="150" height="2"
+  <rect x="-150" y="14"
+        width="150" height="2"
         fill="url(#pulse)">
+
     <animate
       attributeName="x"
       from="-150"
       to="800"
       dur="3s"
-      repeatCount="indefinite"
-    />
+      repeatCount="indefinite"/>
+
   </rect>
 
   <path
-    d="M400 7 L405 12 L400 17 L395 12 Z"
-    fill="#dddddd">
+    d="M400 10 L405 15 L400 20 L395 15 Z"
+    fill="#eeeeee">
+
     <animate
       attributeName="opacity"
-      values="1;0.2;1;0;1"
-      keyTimes="0;0.4;0.5;0.52;1"
+      values="1;0.2;1"
       dur="2s"
-      repeatCount="indefinite"
-    />
+      repeatCount="indefinite"/>
+
   </path>
 
 </svg>
