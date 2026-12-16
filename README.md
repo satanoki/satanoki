@@ -1,45 +1,71 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Timur Ablyazov
-======================================================================================================================================
 
-Student
--------
-
-👋 Hi! I’m Timur, a beginner web and mobile developer. I’m focusing on areas like C++, HTML, JavaScript, and Python. I strive to create efficient and user-friendly solutions while learning new technologies and improving my skills. I'm open to exciting projects that will help me grow and deepen my knowledge. Let’s create something awesome together! 👋
 <div align="center">
-  <img height="300" width="600" src="https://i.pinimg.com/originals/47/20/51/472051c6d88bd2837525520597251d67.gif"  />
+
+<img src="./banner.png" width="100%" alt="Satanoki Banner"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=3000&pause=1500&color=E0E0E0&center=true&vCenter=true&width=600&height=70&lines=S+A+T+A+N+O+K+I" alt="SATANOKI"/>
+
+<sub>「 Silence speaks louder than words. 」</sub>
+
 </div>
 
+---
 
+<h3 align="center">⌘ S Y S T E M _ I N F O</h3>
 
-* 🌍  I'm based in Crimea, Simferopol
-* ✉️  You can contact me at [florq228@gmail.com](mailto:florq228@gmail.com)
-<div align="left">
-<img height="200" width="300" src="https://i.pinimg.com/originals/70/37/d4/7037d478852af21357f038fac2d2e9f6.gif"  />
-</div>
+```text
+> user     : satanoki
+> name     : Timur Ablyazov
+> role     : Developer
+> status   : Learning...
+> system   : Online
+```
 
-<a href="https://www.github.com/satanoki" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/satanoki?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Skills
+---
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
+<h3 align="center">T E C H N O L O G I E S</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-161616?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-161616?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-161616?style=for-the-badge&logoColor=white"/>
 </p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://discord.com/users/satanoki" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/satanoki" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a>
+<h3 align="center">S T A T I S T I C S</h3>
+
 <div align="center">
- 
-  <a href="https://t.me/sledqq" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  </a>
-</div></p>
-### Badges
 
-<b>My GitHub Stats</b>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=satanoki&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=b0b0b0&icon_color=ffffff&hide_border=true"/>
 
-<a href="http://www.github.com/satanoki"><img src="https://github-readme-stats.vercel.app/api?username=satanoki&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="satanoki's GitHub stats" /></a>
+<img width="49%" src="https://streak-stats.demolab.com?user=satanoki&background=0D1117&border=303030&stroke=555555&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=AAAAAA&sideLabels=AAAAAA&dates=888888&hide_border=true"/>
 
-<a href="http://www.github.com/satanoki"><img src="https://github-readme-streak-stats.herokuapp.com/?user=satanoki&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+</div>
+
+---
+
+<h3 align="center">A C T I V I T Y</h3>
+
+<div align="center">
+  <!-- SNAKE -->
+</div>
+
+---
+
+<div align="center">
+
+<sub>ＥＮＤ ＯＦ ＴＲＡＮＳＭＩＳＳＩＯＮ</sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=satanoki&color=333333&style=flat-square&label=VISITORS"/>
+
+</div>
+
 
 
