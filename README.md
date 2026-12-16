@@ -52,7 +52,9 @@
 <h3 align="center">A C T I V I T Y</h3>
 
 <div align="center">
-  <!-- SNAKE -->
+  
+<img src="https://raw.githubusercontent.com/satanoki/satanoki/output/github-snake.svg" width="100%" alt="Contribution Snake"/>
+
 </div>
 
 ---
